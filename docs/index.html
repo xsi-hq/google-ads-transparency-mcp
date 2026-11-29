@@ -41,7 +41,7 @@ footer { padding:40px 24px 64px; }
   <nav>
     <a href="fr.html">Français</a>
     <a href="https://apify.com/xsi/google-ads-transparency">Apify Store</a>
-    <a href="https://github.com/Bilal10B/google-ads-transparency-mcp#google-ads-transparency-mcp--api">README</a>
+    <a href="https://github.com/xsi-hq/google-ads-transparency-mcp#google-ads-transparency-mcp--api">README</a>
   </nav>
 </header>
 <main>
@@ -116,7 +116,7 @@ run = client.actor(&quot;xsi/google-ads-transparency&quot;).call(
 )
 for ad in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
     print(ad[&quot;query&quot;], ad[&quot;region&quot;], ad.get(&quot;headline&quot;), ad.get(&quot;selectedRegion&quot;))</code></pre>
-<p>JavaScript and cURL versions are in the <a href="https://github.com/Bilal10B/google-ads-transparency-mcp/tree/main/examples">examples folder</a>. Swap the domains and country codes for any other competitor: <code>shopify.com</code>, <code>apple.com</code>, a client&#x27;s rival, whatever you need.</p>
+<p>JavaScript and cURL versions are in the <a href="https://github.com/xsi-hq/google-ads-transparency-mcp/tree/main/examples">examples folder</a>. Swap the domains and country codes for any other competitor: <code>shopify.com</code>, <code>apple.com</code>, a client&#x27;s rival, whatever you need.</p>
 <h3>MCP, for AI agents</h3>
 <p>The same product is a remote MCP server (Streamable HTTP):</p>
 <pre><code>{
@@ -148,7 +148,7 @@ for ad in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
 <ul>
 <li><a href="https://apify.com/xsi/google-ads-transparency">Google Ads Transparency Actor on the Apify Store</a></li>
 <li><a href="https://xsi--google-ads-transparency.apify.actor/mcp">MCP endpoint</a></li>
-<li><a href="https://github.com/Bilal10B/google-ads-transparency-mcp/blob/main/examples/sample-output.json">Sample output from this run</a></li>
+<li><a href="https://github.com/xsi-hq/google-ads-transparency-mcp/blob/main/examples/sample-output.json">Sample output from this run</a></li>
 <li><a href="https://adstransparency.google.com/">Google Ads Transparency Center</a></li>
 </ul>
 </main>

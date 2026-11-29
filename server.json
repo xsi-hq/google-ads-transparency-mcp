@@ -6,7 +6,7 @@
   "version": "2.1.0",
   "websiteUrl": "https://apify.com/xsi/google-ads-transparency",
   "repository": {
-    "url": "https://github.com/Bilal10B/google-ads-transparency-mcp",
+    "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
     "source": "github"
   },
   "icons": [

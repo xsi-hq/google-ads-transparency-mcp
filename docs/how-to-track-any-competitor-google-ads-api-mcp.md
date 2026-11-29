@@ -109,7 +109,7 @@ for ad in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(ad["query"], ad["region"], ad.get("headline"), ad.get("selectedRegion"))
 ```
 
-JavaScript and cURL versions are in the [examples folder](https://github.com/Bilal10B/google-ads-transparency-mcp/tree/main/examples). Swap the domains and country codes for any other competitor: `shopify.com`, `apple.com`, a client's rival, whatever you need.
+JavaScript and cURL versions are in the [examples folder](https://github.com/xsi-hq/google-ads-transparency-mcp/tree/main/examples). Swap the domains and country codes for any other competitor: `shopify.com`, `apple.com`, a client's rival, whatever you need.
 
 ### MCP, for AI agents
 

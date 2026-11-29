@@ -2,7 +2,7 @@
 
 Staging only. **Do not `git push`** until the owner explicitly asks to publish these files.
 
-Public repository: [Bilal10B/google-ads-transparency-mcp](https://github.com/Bilal10B/google-ads-transparency-mcp)
+Public repository: [xsi-hq/google-ads-transparency-mcp](https://github.com/xsi-hq/google-ads-transparency-mcp) (transferred from Bilal10B)
 
 Canonical working copy on this machine: `/workspace/gh-v2/`
 Secondary staging copy (no `.git`): `/workspace/apify-actors/google-ads-transparency/visibilite/github-repo/`

@@ -205,7 +205,7 @@ This tool only reads **public** data from Google's Ads Transparency Center. It d
 
 ## License
 
-The documentation and examples in this repository are under the [MIT License](LICENSE). The hosted Actor is a paid service on the Apify Store; using it is subject to [Apify's terms](https://apify.com/terms) and [Google's Ads Transparency Center terms](https://adstransparency.google.com/).
+The documentation and examples in this repository are under the [MIT License](LICENSE). The hosted Actor is a paid service on the Apify Store; using it is subject to [Apify's terms](https://docs.apify.com/legal/general-terms-and-conditions) and [Google's Ads Transparency Center terms](https://adstransparency.google.com/).
 
 
 ## Free workflows (n8n, Make, Clay)

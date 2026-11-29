@@ -41,7 +41,7 @@ footer { padding:40px 24px 64px; }
   <nav>
     <a href="index.html">English</a>
     <a href="https://apify.com/xsi/google-ads-transparency">Apify Store</a>
-    <a href="https://github.com/Bilal10B/google-ads-transparency-mcp#google-ads-transparency-mcp--api">README</a>
+    <a href="https://github.com/xsi-hq/google-ads-transparency-mcp#google-ads-transparency-mcp--api">README</a>
   </nav>
 </header>
 <main>
@@ -116,7 +116,7 @@ run = client.actor(&quot;xsi/google-ads-transparency&quot;).call(
 )
 for ad in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
     print(ad[&quot;query&quot;], ad[&quot;region&quot;], ad.get(&quot;headline&quot;), ad.get(&quot;selectedRegion&quot;))</code></pre>
-<p>Les versions JavaScript et cURL sont dans le <a href="https://github.com/Bilal10B/google-ads-transparency-mcp/tree/main/examples">dossier examples</a>. Remplacez les domaines et les codes pays pour n’importe quel autre concurrent : <code>shopify.com</code>, <code>apple.com</code>, le rival d’un client, ce que vous voulez.</p>
+<p>Les versions JavaScript et cURL sont dans le <a href="https://github.com/xsi-hq/google-ads-transparency-mcp/tree/main/examples">dossier examples</a>. Remplacez les domaines et les codes pays pour n’importe quel autre concurrent : <code>shopify.com</code>, <code>apple.com</code>, le rival d’un client, ce que vous voulez.</p>
 <h3>MCP, pour les agents IA</h3>
 <p>Le même produit est un serveur MCP distant (Streamable HTTP) :</p>
 <pre><code>{
@@ -148,7 +148,7 @@ for ad in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
 <ul>
 <li><a href="https://apify.com/xsi/google-ads-transparency">Actor Google Ads Transparency sur le Store Apify</a></li>
 <li><a href="https://xsi--google-ads-transparency.apify.actor/mcp">Endpoint MCP</a></li>
-<li><a href="https://github.com/Bilal10B/google-ads-transparency-mcp/blob/main/examples/sample-output.json">Échantillon de ce run</a></li>
+<li><a href="https://github.com/xsi-hq/google-ads-transparency-mcp/blob/main/examples/sample-output.json">Échantillon de ce run</a></li>
 <li><a href="https://adstransparency.google.com/">Google Ads Transparency Center</a></li>
 </ul>
 </main>
