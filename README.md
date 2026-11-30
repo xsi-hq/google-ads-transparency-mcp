@@ -10,7 +10,9 @@ In the EU and EEA you also get a unique bonus: the **official impression range p
 
 This repository documents the public [Apify Actor](https://apify.com/xsi/google-ads-transparency) and its MCP server. It does not contain the Actor's source code.
 
-**$1 per 1,000 ads** ($0.001 per ad, ad copy included, no start fee; $0.70 per 1,000 on Apify GOLD plans). **$0.0015** for an ad with full EU details. A free Apify account includes **$5 of monthly credit**.
+**$1 per 1,000 ads** ($0.001 per ad, ad copy included, no start fee; $0.70 per 1,000 on Apify GOLD plans). **$0.0015** for an ad with full EU details. The Apify Free plan includes $5 a month to spend in Apify Store ([apify.com/pricing](https://apify.com/pricing), checked 30 Nov 2026).
+
+Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
 
 - Store: [apify.com/xsi/google-ads-transparency](https://apify.com/xsi/google-ads-transparency)
 - MCP endpoint (Streamable HTTP): `https://xsi--google-ads-transparency.apify.actor/mcp`
@@ -129,6 +131,15 @@ Transport: **Streamable HTTP**. Auth: your Apify token as a Bearer token.
 
 Paste that into Cursor (`~/.cursor/mcp.json`), Claude Desktop (`claude_desktop_config.json`), or any client that supports remote MCP servers over Streamable HTTP.
 
+### Stdio clients and Docker
+
+For a client that only speaks stdio, the [`Dockerfile`](Dockerfile) in this repository runs a small bridge ([`mcp-remote`](https://www.npmjs.com/package/mcp-remote) 0.17.2) to the same hosted endpoint. It contains no Actor code and stores no token.
+
+```bash
+docker build -t google-ads-transparency-mcp .
+docker run -i --rm -e APIFY_TOKEN=YOUR_APIFY_TOKEN google-ads-transparency-mcp
+```
+
 ### Tools
 
 | Tool | What it does | Billing |
@@ -175,7 +186,9 @@ More of this run, trimmed, is in [`examples/sample-output.json`](examples/sample
 
 ## Pricing
 
-You only pay for results. Apify compute and proxy are included in these prices. There is no start fee.
+Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
+
+Apify compute and proxy are included in these prices. There is no start fee.
 
 | Event | FREE plan | BRONZE | SILVER | GOLD+ |
 |---|---|---|---|---|
