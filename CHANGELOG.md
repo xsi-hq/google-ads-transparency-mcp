@@ -2,6 +2,12 @@
 
 This repository documents the hosted MCP server of the Apify Actor `xsi/google-ads-transparency`. It does not contain the Actor's source code. Actor Store builds are numbered separately on [the Store page](https://apify.com/xsi/google-ads-transparency).
 
+## 2.1.17 — rollback (prepared, not published)
+
+Rollback of 2.1.16. `server.json` returns to the 2.1.15 content: a single remote, the Actor's Standby endpoint `https://xsi--google-ads-transparency.apify.actor/mcp` (Apify token required). The token-free façade remote `https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp` is removed from the listing. Registry only: no Actor build, run or tag. The Actor stays at its current `latest` build.
+
+Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
+
 ## 2.1.16 — unreleased (VGX-18c-SRV, registry listing; pending Quality gate and Worker deployment)
 
 - `server.json` lists the token-free façade `https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp` (Cloudflare Worker) as the first remote: `initialize`, `tools/list` and `ping` answer from a static catalog without an Apify token and without waking the Actor; `tools/call` still needs your Apify token and is forwarded to the Standby endpoint below (you pay the run, as before).
