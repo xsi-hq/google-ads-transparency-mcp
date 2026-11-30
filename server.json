@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Bilal10B/google-ads-transparency",
+  "name": "io.github.xsi-hq/google-ads-transparency",
   "title": "Google Ads Transparency — API & MCP",
-  "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes. $1/1K.",
-  "version": "2.1.0",
-  "websiteUrl": "https://apify.com/xsi/google-ads-transparency",
+  "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes.",
+  "version": "2.1.14",
+  "websiteUrl": "https://tools.xsi-ai.com/google-ads-transparency-mcp/",
   "repository": {
     "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
     "source": "github"
@@ -25,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token: the word 'Bearer', a space, then your Apify API token from https://console.apify.com/settings/integrations. A free Apify account includes $5 of monthly credit.",
+          "description": "Bearer token: the word 'Bearer', a space, then your Apify API token from https://console.apify.com/settings/integrations. Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
           "isRequired": true,
           "isSecret": true
         }
