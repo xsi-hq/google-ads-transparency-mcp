@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://xsi-mcp.<SUBDOMAIN>.workers.dev/gatc/mcp",
+      "url": "https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp",
       "headers": [
         {
           "name": "Authorization",
