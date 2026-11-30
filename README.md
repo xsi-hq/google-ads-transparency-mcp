@@ -1,6 +1,6 @@
 # Google Ads Transparency MCP & API
 
-[![Glama MCP server](https://glama.ai/mcp/servers/Bilal10B/google-ads-transparency-mcp/badge)](https://glama.ai/mcp/servers/Bilal10B/google-ads-transparency-mcp) [![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.Bilal10B/google-ads-transparency/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Bilal10B/google-ads-transparency)
+[![Glama MCP server](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp/badge)](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp) [![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency)
 
 Track **any competitor's Google ads worldwide** — on Search, YouTube, Shopping, Maps and Google Play — from Google's official [Ads Transparency Center](https://adstransparency.google.com/), as clean JSON.
 
