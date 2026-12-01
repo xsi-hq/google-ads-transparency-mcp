@@ -3,7 +3,7 @@
   "name": "io.github.xsi-hq/google-ads-transparency",
   "title": "Google Ads Transparency — API & MCP",
   "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes.",
-  "version": "2.1.16",
+  "version": "2.1.17",
   "websiteUrl": "https://tools.xsi-ai.com/google-ads-transparency-mcp/",
   "repository": {
     "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
@@ -25,20 +25,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for initialize and tools/list (free, static catalog, no Apify call). Required for tools/call: 'Bearer ' + your Apify API token (https://console.apify.com/settings/integrations). Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
+          "description": "Not required for initialize or tools/list (static catalog, no Apify run; verified 2026-12-01). tools/call is not available on this remote. To run the Actor, use Apify's MCP server https://mcp.apify.com?tools=xsi/google-ads-transparency with 'Bearer ' + your Apify API token (https://console.apify.com/settings/integrations). Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
           "isRequired": false,
-          "isSecret": true
-        }
-      ]
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://xsi--google-ads-transparency.apify.actor/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer token: the word 'Bearer', a space, then your Apify API token from https://console.apify.com/settings/integrations. Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
-          "isRequired": true,
           "isSecret": true
         }
       ]
