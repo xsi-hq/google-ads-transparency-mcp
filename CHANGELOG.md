@@ -2,11 +2,11 @@
 
 This repository documents the hosted Apify Actor `xsi/google-ads-transparency` and how to call it through the Apify API or Apify's MCP server. It does not contain the Actor's source code. Actor Store builds are numbered separately on [the Store page](https://apify.com/xsi/google-ads-transparency).
 
-## Unreleased — 2026-12-01 (FX-45, pending Quality; do not merge or publish the MCP registry)
+## Unreleased — 2026-12-01 (FX-45, pending Quality; do not merge)
 
-- Removed the unverified dedicated MCP URL `https://xsi--google-ads-transparency.apify.actor/mcp` from README, `server.json`, examples, docs and the stdio Dockerfile. Proof: `GET /v2/acts/xsi~google-ads-transparency` returns `actorStandby.isEnabled=false` and `standbyUrl=null`.
-- Clients should use Apify's MCP server `https://mcp.apify.com?tools=xsi/google-ads-transparency` ([docs](https://docs.apify.com/mcp)).
-- `server.json` no longer lists the Standby remote. The façade remote is kept but its header text states that `tools/call` is not currently available. This PR does not republish the MCP registry.
+- Removed the unverified dedicated MCP URL `https://xsi--google-ads-transparency.apify.actor/mcp` from README, examples, docs and the stdio Dockerfile. Proof: `GET /v2/acts/xsi~google-ads-transparency` returns `actorStandby.isEnabled=false` and `standbyUrl=null`.
+- Clients should use Apify's MCP server `https://mcp.apify.com?tools=xsi/google-ads-transparency` ([docs](https://docs.apify.com/mcp)), which exposes the Actor as the tool `xsi--google-ads-transparency` (`call-actor` is not loaded on that URL). The README no longer lists the four Standby-only tools or their per-call prices.
+- `server.json` is unchanged from `main`, so a merge does not trigger `.github/workflows/publish-mcp.yml` (`on.push.branches: [main]`, `paths: [server.json]`). The live registry entry is left as it is; any change to it waits on a Dalton decision. `publish-mcp.yml` is not modified.
 
 Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
 

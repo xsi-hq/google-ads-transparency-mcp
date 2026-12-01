@@ -25,8 +25,20 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for initialize and tools/list (static catalog, no Apify call). tools/call is not currently available: the Actor's Standby MCP endpoint is disabled (actorStandby.isEnabled=false). Use Apify's MCP server https://mcp.apify.com?tools=xsi/google-ads-transparency with 'Bearer ' + your Apify API token (https://console.apify.com/settings/integrations). Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
+          "description": "Optional for initialize and tools/list (free, static catalog, no Apify call). Required for tools/call: 'Bearer ' + your Apify API token (https://console.apify.com/settings/integrations). Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
           "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://xsi--google-ads-transparency.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: the word 'Bearer', a space, then your Apify API token from https://console.apify.com/settings/integrations. Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.",
+          "isRequired": true,
           "isSecret": true
         }
       ]
