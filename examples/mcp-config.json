@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "google-ads-transparency": {
-      "url": "https://xsi--google-ads-transparency.apify.actor/mcp",
+    "apify": {
+      "url": "https://mcp.apify.com?tools=xsi/google-ads-transparency",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

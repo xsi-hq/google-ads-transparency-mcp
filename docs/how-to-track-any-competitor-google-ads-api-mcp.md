@@ -113,13 +113,13 @@ JavaScript and cURL versions are in the [examples folder](https://github.com/xsi
 
 ### MCP, for AI agents
 
-The same product is a remote MCP server (Streamable HTTP):
+The Actor is usable from AI agents through Apify's MCP server (Streamable HTTP):
 
 ```json
 {
   "mcpServers": {
-    "google-ads-transparency": {
-      "url": "https://xsi--google-ads-transparency.apify.actor/mcp",
+    "apify": {
+      "url": "https://mcp.apify.com?tools=xsi/google-ads-transparency",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -128,12 +128,7 @@ The same product is a remote MCP server (Streamable HTTP):
 }
 ```
 
-Tools:
-
-- `find_advertiser` — name or website → advertiser IDs
-- `list_ads` — ads for a domain or advertiser, filtered by country, format, platform and dates
-- `get_ad_details` — one ad, including EU impressions and targeting when they exist
-- `new_ads_since` — ads first shown on or after a date, for a daily or weekly watch
+Ask the agent to run `xsi/google-ads-transparency` with `call-actor`, then read the rows with `get-dataset-items`. See the [Apify MCP documentation](https://docs.apify.com/mcp).
 
 An agent can then be asked, for example: “What new ads has Nike run in the US and Germany since 1 November?” or “Compare adidas.com ad volume in the UK and France.”
 
@@ -147,7 +142,6 @@ You only pay for results. Compute and proxy are included. No start fee.
 | Ad with EU details (replaces the ad price) | $0.0015 ($0.001 on GOLD) |
 | Ad copy read by OCR (opt-in, off by default), only when text is found | $0.001 |
 | New-ad alert (monitor mode) | $0.005 |
-| MCP tool call | $0.003, plus the events above |
 
 *Prices updated on 26 Nov 2026 (v2.1). The Apify Store page is the reference.*
 
@@ -162,6 +156,6 @@ Nike, Adidas and other brand names are used here only as examples of public tran
 ## Links
 
 - [Google Ads Transparency Actor on the Apify Store](https://apify.com/xsi/google-ads-transparency)
-- [MCP endpoint](https://xsi--google-ads-transparency.apify.actor/mcp)
+- [Apify MCP documentation](https://docs.apify.com/mcp)
 - [Sample output from this run](../examples/sample-output.json)
 - [Google Ads Transparency Center](https://adstransparency.google.com/)
