@@ -4,18 +4,18 @@
 
 Track **any competitor's Google ads worldwide** — on Search, YouTube, Shopping, Maps and Google Play — from Google's official [Ads Transparency Center](https://adstransparency.google.com/), as clean JSON.
 
-Use it as a regular Apify API (Python, JavaScript, cURL) or as an **MCP server** that AI agents (Claude, ChatGPT, Cursor, n8n, LangChain) can call directly.
+Use it as a regular Apify API (Python, JavaScript, cURL) or through **Apify's MCP server** (`https://mcp.apify.com?tools=xsi/google-ads-transparency`) that AI agents (Claude, ChatGPT, Cursor, n8n, LangChain) can call.
 
 In the EU and EEA you also get a unique bonus: the **official impression range per country and per platform**, plus the **audience-selection criteria** the advertiser used, published by Google under the EU Digital Services Act (DSA). Those ranges are not published for the US or the UK.
 
-This repository documents the public [Apify Actor](https://apify.com/xsi/google-ads-transparency) and its MCP server. It does not contain the Actor's source code.
+This repository documents the public [Apify Actor](https://apify.com/xsi/google-ads-transparency) and how to call it through the Apify API or Apify's MCP server. It does not contain the Actor's source code.
 
 **$1 per 1,000 ads** ($0.001 per ad, ad copy included, no start fee; $0.70 per 1,000 on Apify GOLD plans). **$0.0015** for an ad with full EU details. The Apify Free plan includes $5 a month to spend in Apify Store ([apify.com/pricing](https://apify.com/pricing), checked 30 Nov 2026).
 
 Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
 
 - Store: [apify.com/xsi/google-ads-transparency](https://apify.com/xsi/google-ads-transparency)
-- MCP endpoint (Streamable HTTP): `https://xsi--google-ads-transparency.apify.actor/mcp`
+- MCP (via Apify's MCP server): `https://mcp.apify.com?tools=xsi/google-ads-transparency`
 - Demo: [How to track any competitor's Google Ads (and get EU impression data) with an API / MCP](docs/how-to-track-any-competitor-google-ads-api-mcp.md) ([version française](docs/comment-suivre-les-google-ads-dun-concurrent-api-mcp.md))
 
 ![Sample output: Nike and HubSpot ads in the United States](docs/sample-output.png)
@@ -35,7 +35,7 @@ Pay per result. No xsi subscription; volume discount tiers require a paid Apify 
 - **EU bonus:** official DSA impression ranges by country and platform, plus targeting criteria (demographics, locations, contextual signals, customer lists, topics of interest).
 - **Ready-made signals on every ad (v2.1):** `daysActive`, `isWinningAd`, `isNewLaunch`, `detectedPromoCodes`, `detectedDiscounts`, plus one free `domain_summary` row per website (active, winning and new ads, format split, oldest ad, promo codes).
 - **New-ad and stopped-ad alerts** you can schedule daily or weekly (stopped-ad rows are free).
-- **MCP server** with four tools, so agents can ask “what is Nike running in the US this week?” without a custom integration.
+- **Apify MCP:** add `https://mcp.apify.com?tools=xsi/google-ads-transparency` to an MCP client so agents can ask “what is Nike running in the US this week?” without a custom integration.
 - **$0.001 per ad** among the most-used Transparency Center Actors on the Apify Store as of 26 November 2026, with no start fee. Empty or failed results are not billed, and a run never exceeds your cost cap.
 
 YouTube video *files* are not downloaded (YouTube's terms forbid it). You get the official video ID, the YouTube URL and, if you turn the option on, the thumbnail.
@@ -119,8 +119,8 @@ Transport: **Streamable HTTP**. Auth: your Apify token as a Bearer token.
 ```json
 {
   "mcpServers": {
-    "google-ads-transparency": {
-      "url": "https://xsi--google-ads-transparency.apify.actor/mcp",
+    "apify": {
+      "url": "https://mcp.apify.com?tools=xsi/google-ads-transparency",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -129,11 +129,11 @@ Transport: **Streamable HTTP**. Auth: your Apify token as a Bearer token.
 }
 ```
 
-Paste that into Cursor (`~/.cursor/mcp.json`), Claude Desktop (`claude_desktop_config.json`), or any client that supports remote MCP servers over Streamable HTTP.
+Paste that into Cursor (`~/.cursor/mcp.json`), Claude Desktop (`claude_desktop_config.json`), or any client that supports remote MCP servers over Streamable HTTP. See the [Apify MCP documentation](https://docs.apify.com/mcp).
 
 ### Stdio clients and Docker
 
-For a client that only speaks stdio, the [`Dockerfile`](Dockerfile) in this repository runs a small bridge ([`mcp-remote`](https://www.npmjs.com/package/mcp-remote) 0.17.2) to the same hosted endpoint. It contains no Actor code and stores no token.
+For a client that only speaks stdio, the [`Dockerfile`](Dockerfile) in this repository runs a small bridge ([`mcp-remote`](https://www.npmjs.com/package/mcp-remote) 0.17.2) to Apify's MCP server. It contains no Actor code and stores no token.
 
 ```bash
 docker build -t google-ads-transparency-mcp .
