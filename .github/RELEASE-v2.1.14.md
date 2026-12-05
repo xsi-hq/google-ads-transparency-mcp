@@ -2,7 +2,7 @@
 
 Documentation release for the hosted MCP server of the Apify Actor [xsi/google-ads-transparency](https://apify.com/xsi/google-ads-transparency).
 
-- Official MCP Registry name is now `io.github.xsi-hq/google-ads-transparency` (2.1.14). The former `io.github.Bilal10B/google-ads-transparency` entries are deprecated.
+- Official MCP Registry name is now `io.github.xsi-hq/google-ads-transparency` (2.1.14). The entries published earlier under the previous personal namespace are deprecated.
 - Repository moved to the xsi-hq GitHub organization; website: https://tools.xsi-ai.com/google-ads-transparency-mcp/
 - OCR of image-only text ads is opt-in (off by default since Actor build 2.1.14).
 - New `Dockerfile`: a stdio bridge (mcp-remote 0.17.2) to `https://xsi--google-ads-transparency.apify.actor/mcp` for stdio-only clients. Requires `APIFY_TOKEN`.
