@@ -173,6 +173,10 @@ The US and the UK do not get official impression counts. The EU bonus shows up o
 
 More of this run, trimmed, is in [`examples/sample-output.json`](examples/sample-output.json). The [demo article](docs/how-to-track-any-competitor-google-ads-api-mcp.md) walks through all 16 ads.
 
+## Try it on Glama
+
+This server is listed on Glama: [glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp). There you can browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## Pricing
 
 Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
