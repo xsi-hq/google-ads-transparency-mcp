@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xsi-hq/google-ads-transparency",
   "title": "Google Ads Transparency — API & MCP",
-  "description": "Competitors' Google ads via the Apify API: ad copy, winning, new & stopped ads, promo codes.",
-  "version": "2.1.17",
+  "description": "Explore competitors' public Google ads: copy, dates, promo codes, and EU reach when available.",
+  "version": "2.1.18",
   "websiteUrl": "https://tools.xsi-ai.com/google-ads-transparency-mcp/",
   "repository": {
     "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
@@ -15,6 +15,20 @@
       "mimeType": "image/png",
       "sizes": [
         "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=xsi/google-ads-transparency",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by a space and your Apify API token. Actor run events may be billable.",
+          "isRequired": true,
+          "isSecret": true
+        }
       ]
     }
   ]
