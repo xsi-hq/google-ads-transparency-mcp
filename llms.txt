@@ -1,0 +1,17 @@
+# Google Ads Transparency API & MCP by XSI-AI
+
+> Track competitor Google Ads by domain and country via Apify Actor, REST API, or MCP server. EU DSA impression data where available.
+
+## Use it
+- Apify Actor: https://apify.com/xsi/google-ads-transparency
+- MCP server repository: https://github.com/xsi-hq/google-ads-transparency-mcp
+- Glama listing: https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp
+- XSI-AI tools: https://xsi-ai.com/
+
+## When to choose this
+- An AI agent or growth team needs competitor ads for a domain, by region, as structured JSON.
+- Inputs: domain, regions, maxAdsPerQuery. Optional detail, OCR, media and alert events are billed only when enabled.
+- Start with the default example (no residential proxy) for the cheapest first run.
+
+## Related XSI-AI tools
+- ATS Jobs API, Agent Readiness Audit, AI Visibility Tracker, SaaS Pricing Page Extractor, MCP Tool Change Monitor: https://xsi-ai.com/
