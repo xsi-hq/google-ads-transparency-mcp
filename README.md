@@ -14,6 +14,7 @@ This repository documents the public [Apify Actor](https://apify.com/xsi/google-
 
 Pay per result. No xsi subscription; volume discount tiers require a paid Apify plan.
 
+- Website & live examples: [xsi-ai.com](https://xsi-ai.com/tools/google-ads-transparency.html) · [Nike ads](https://xsi-ai.com/advertisers/nike) · [Adidas ads](https://xsi-ai.com/advertisers/adidas)
 - Store: [apify.com/xsi/google-ads-transparency](https://apify.com/xsi/google-ads-transparency)
 - MCP (via Apify's MCP server): `https://mcp.apify.com?tools=xsi/google-ads-transparency`
 - Demo: [How to track any competitor's Google Ads (and get EU impression data) with an API / MCP](docs/how-to-track-any-competitor-google-ads-api-mcp.md) ([version française](docs/comment-suivre-les-google-ads-dun-concurrent-api-mcp.md))
