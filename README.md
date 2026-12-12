@@ -1,6 +1,6 @@
 # Google Ads Transparency MCP & API
 
-[![Glama MCP server](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp/badge)](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp) [![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency) [![Featured on TrustedMCP](https://trustedmcp.io/badge/s/zaxhth01fwnmqq5enera.svg)](https://trustedmcp.io/l/zaxhth01fwnmqq5enera)
+[![Glama MCP server](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp/badge)](https://glama.ai/mcp/servers/xsi-hq/google-ads-transparency-mcp) [![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xsi-hq/google-ads-transparency) [![Featured on TrustedMCP](https://trustedmcp.io/badge/s/zaxhth01fwnmqq5enera.svg)](https://trustedmcp.io/l/zaxhth01fwnmqq5enera) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/xsi-hq/google-ads-transparency-mcp)
 
 Track **any competitor's Google ads worldwide** — on Search, YouTube, Shopping, Maps and Google Play — from Google's official [Ads Transparency Center](https://adstransparency.google.com/), as clean JSON.
 
