@@ -1,35 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xsi-hq/google-ads-transparency",
-  "title": "Google Ads Transparency — API & MCP",
-  "description": "Explore competitors' public Google ads: copy, dates, promo codes, and EU reach when available.",
-  "version": "2.1.18",
-  "websiteUrl": "https://tools.xsi-ai.com/google-ads-transparency-mcp/",
+  "title": "XSI-AI — withdrawn",
+  "description": "Withdrawn 2026-12-28. All XSI-AI products deleted. Do not use or send payment.",
+  "version": "2.1.19",
+  "websiteUrl": "https://xsi-ai.com/",
   "repository": {
     "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
     "source": "github"
-  },
-  "icons": [
-    {
-      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/hDmUX7LGyhrnxpjHh-actor-wSrbgwU2Kp5kkJMGf-1VpXIjA8bn-google-ads-transparency-1024.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
-    }
-  ],
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.apify.com?tools=xsi/google-ads-transparency",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer followed by a space and your Apify API token. Actor run events may be billable.",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
-    }
-  ]
+  }
 }
